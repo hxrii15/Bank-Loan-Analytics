@@ -1,8 +1,6 @@
 # 🏦 Bank Loan Analytics Dashboard
 
-An end-to-end loan portfolio analysis built with **Excel, MySQL and Power BI**. It turns two raw loan datasets into an interactive dashboard that shows how much was funded, how much came back, and which borrower segments, loan purposes and regions drive the portfolio.
-
-🎥 **Project video:** [add your LinkedIn post link]
+An end-to-end loan portfolio analysis built with **Excel, MySQL, Power BI and Tableau**. It turns two raw loan datasets into interactive dashboards that show how much was funded, how much came back, and which borrower segments, loan purposes and regions drive the portfolio.
 
 ---
 
@@ -16,8 +14,17 @@ Loan data is usually split across multiple files, which makes it hard to answer 
 - How do loan outcomes (Fully Paid, Current, Charged Off) vary by state?
 - Does income or address verification relate to repayment?
 
-This project combines the datasets, cleans them, calculates the key metrics (KPIs), and presents everything in a single interactive dashboard, so a decision-maker can answer these questions in seconds instead of working through raw tables.
+This project combines the datasets, cleans them, calculates the key metrics (KPIs), and presents everything in interactive dashboards, so a decision-maker can answer these questions in seconds instead of working through raw tables.
 
+---
+
+## 🔗 Live Dashboards
+
+| Tool | Link |
+|------|------|
+| Tableau Public | [View the Tableau dashboard](https://public.tableau.com/shared/FFDSZPPPW?:display_count=n&:origin=viz_share_link) |
+| Power BI | See the `.pbix` file in this repo and the screenshot below |
+| Video walkthrough | https://lnkd.in/p/dqyD-VUT
 ---
 
 ## 📂 Dataset
@@ -36,6 +43,7 @@ The two datasets were cleaned and joined on [common column, e.g. `id`].
 - **Excel:** data cleaning and initial KPI analysis
 - **MySQL:** rebuilt the KPI analysis using joins across the two datasets
 - **Power BI:** data modelling, DAX measures and interactive dashboard design
+- **Tableau:** built the same analysis as a second interactive dashboard
 
 ---
 
@@ -44,7 +52,7 @@ The two datasets were cleaned and joined on [common column, e.g. `id`].
 1. **Data cleaning:** cleaned both datasets column by column (handled missing values, data types and formatting).
 2. **KPI analysis in Excel:** calculated the required KPIs using formulas and pivot tables (`Analysis.xlsx`).
 3. **SQL analysis:** loaded the cleaned data into MySQL and reproduced the same KPIs using joins, with Finance_1 as the first dataset and Finance_2 as the second.
-4. **Dashboard:** built an interactive Power BI dashboard with slicers for Year, Verification Status and Grade.
+4. **Dashboards:** built an interactive Power BI dashboard with slicers for Year, Verification Status and Grade, and recreated the analysis in Tableau Public.
 
 ---
 
@@ -70,7 +78,9 @@ The two datasets were cleaned and joined on [common column, e.g. `id`].
 - **Last Payment and Amount by House Ownership:** payments over time by Mortgage, Rent, Own and Other
 - **Interactive slicers:** Year, Verification Status and Grade
 
-![Dashboard](dashboard.png)
+![Power BI Dashboard].
+<img width="1328" height="742" alt="Screenshot 2026-12-20 155233" src="https://github.com/user-attachments/assets/356fe4a1-f07f-4c94-b5b3-8e4b6065bb3d" />
+
 
 ---
 
@@ -94,6 +104,7 @@ Bank-Loan-Analytics/
 ├── Analysis.xlsx          # Excel KPI analysis
 ├── [SQL script name].sql  # MySQL queries
 ├── [Dashboard name].pbix  # Power BI dashboard
+├── dashboard.png          # Dashboard screenshot
 └── README.md
 ```
 
@@ -104,6 +115,7 @@ Bank-Loan-Analytics/
 1. Open the `.pbix` file in **Power BI Desktop**.
 2. Use the Year, Verification Status and Grade slicers to filter every visual.
 3. Run the `.sql` file in MySQL to reproduce the KPI results.
+4. Or explore the interactive version on [Tableau Public](https://public.tableau.com/shared/FFDSZPPPW?:display_count=n&:origin=viz_share_link).
 
 > Large files are stored with **Git LFS**. Install it with `git lfs install` before cloning.
 
@@ -111,7 +123,6 @@ Bank-Loan-Analytics/
 
 ## 👤 Author
 
-**Hariharan**
+**Hariharan M**
 MCA Graduate | Aspiring Data Analyst
-🔗 [LinkedIn profile link] | 📧 [email]# Bank-Loan-Analytics
-Bank Lome Risk Anlysis 
+🔗 [LinkedIn](https://www.linkedin.com/in/hariharanm-data/)
